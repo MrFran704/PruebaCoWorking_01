@@ -1,0 +1,26 @@
+#: locale=es
+
+## Media
+
+### Título
+panorama_926FE303_9E2D_8CC4_41D8_3102D3AEF68A.label = Panoramicas_CoWorking_0001
+panorama_94FE1856_9E2D_7D4D_41DB_9B1D1BB62BD8.label = Panoramicas_CoWorking_0002
+panorama_94FD0E52_9E2D_7545_41D6_59EAA9AFE0E2.label = Panoramicas_CoWorking_0003
+panorama_94FE63CB_9E2E_935B_41C5_3B05AB956616.label = Panoramicas_CoWorking_0004
+panorama_94FED95D_9E2E_9F7F_41B8_06FA1F7DB30D.label = Panoramicas_CoWorking_0005
+panorama_94FEEF30_9E2E_94C5_41C1_F448B81DF13C.label = Panoramicas_CoWorking_0006
+panorama_94FEE486_9E2E_B5CC_41CB_B0B3B2875A73.label = Panoramicas_CoWorking_0007
+panorama_94FEC9D6_9E2E_BF4C_41E3_7566C12407FD.label = Panoramicas_CoWorking_0008
+panorama_94FF3F86_9E2E_B3CD_41A9_18C3D225138D.label = Panoramicas_CoWorking_0009
+panorama_94FEE4CC_9E2E_955D_41E3_0627AF170BD2.label = Panoramicas_CoWorking_0010
+panorama_94FF0A77_9E2E_9D4B_41C6_F196B5988CDD.label = Panoramicas_CoWorking_0011
+panorama_94FF0FBD_9E2E_933C_41DD_C5B83CBBFF5F.label = Panoramicas_CoWorking_0012
+panorama_94FF74F2_9E2E_F545_41AC_EA08ED651874.label = Panoramicas_CoWorking_0013
+panorama_94FF1A49_9E2E_FD47_41E1_F3314C587342.label = Panoramicas_CoWorking_0014
+
+## Tour
+
+### Descripción
+
+### Título
+tour.name = Sin Título 4
